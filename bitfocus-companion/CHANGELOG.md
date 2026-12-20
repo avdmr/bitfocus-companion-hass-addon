@@ -1,3 +1,6 @@
+## 0.3.9
+Updated Companion docker image to v5.1.5
+
 ## 0.3.8
 Updated Companion docker image to v5.1.4
 
